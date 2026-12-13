@@ -1,0 +1,19 @@
+# ==========================================
+# AmeessiahaPortal 配置文件
+# ==========================================
+
+# 触发冷却时间（毫秒），避免玩家反复触发
+trigger:
+  cooldown-millis: 2000
+
+# 创建传送门时自动附加的默认 Action 列表
+# 支持的 type:
+#   bungee-teleport  跨服传送（需要 BungeeCord 环境）
+#   message          给玩家发送消息
+default-actions:
+  - type: bungee-teleport
+    server: lobby
+    message: "&a正在将你传送到主城，请稍候..."
+
+# 传送门数据（由插件自动维护，请勿手工修改格式）
+portals: {}
